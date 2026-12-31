@@ -8,7 +8,7 @@ Jeg er sykepleier og bygger spill, nettsider og arbeidsverktøy med kunstig inte
 
 | Prosjekt | Hva det er | Teknologi |
 |---|---|---|
-| [Fritt fall](https://github.com/mahdihosseini1605/fritt-fall) ([spill](https://mahdihosseini1605.github.io/fritt-fall/)) | Fallskjermspill i 3D som kan styres med kroppen foran kameraet | JavaScript, Three.js, TensorFlow.js, MoveNet |
+| Fritt fall (privat) | Fallskjermspill i 3D som kan styres med kroppen foran kameraet | JavaScript, Three.js, TensorFlow.js, MoveNet |
 | [Din første flytur](https://mahdihosseini1605.github.io/forste-flytur/) | Interaktiv guide til vindtunnelflyging for nybegynnere | HTML, CSS, Three.js |
 
 Nettsider jeg lager for butikker, vises ikke her før de er lansert.
